@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "9474d263f4f55da6",
+    "type": "split",
+    "children": [
+      {
+        "id": "66cf8a0ead13aff6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ca41e5f86935bd3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "directions/01-reasoning/surveys/frontiers-in-llm-reasoning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "frontiers-in-llm-reasoning"
+            }
+          },
+          {
+            "id": "0cb9e9f207e7c759",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "directions/01-reasoning/surveys/frontiers-in-llm-reasoning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "frontiers-in-llm-reasoning"
+            }
+          },
+          {
+            "id": "560483e35679da0f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "directions/02-agentic-rl/rl-based-agentic-search.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "rl-based-agentic-search"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "073752a21daf3758",
+    "type": "split",
+    "children": [
+      {
+        "id": "43d7b82850c9c5b5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dd626b5ebb4c3bc2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "18d243ae9fd1eb56",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "86355fbd452d059a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9745a5bd66b945b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "44ebd81618d83fe5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "428aa7d9b1cafefe",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ICML-RLxF/sketch.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "sketch 的反向链接列表"
+            }
+          },
+          {
+            "id": "5bf133deb8375bbd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "ICML-RLxF/sketch.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "sketch 的出链列表"
+            }
+          },
+          {
+            "id": "9cb4b102e7342816",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "230e8ac25cfe845c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "0253dcb31e1f69b1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "ICML-RLxF/sketch.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "sketch 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "560483e35679da0f",
+  "lastOpenFiles": [
+    "directions/02-agentic-rl/landscape-of-agentic-rl-for-llms.md",
+    "directions/01-reasoning/surveys/toward-large-reasoning-models.md",
+    "directions/35-ai-neuroscience/prof.md.tmp.44468.1776786024593",
+    "directions/34-ai-physics-climate/prof.md.tmp.44468.1776785994889",
+    "directions/32-ai-biology/prof.md.tmp.44468.1776785954114",
+    "directions/31-medical-imaging/prof.md.tmp.44468.1776785929178",
+    "directions/01-reasoning/未命名.md",
+    "directions/30-video-understanding-generation/prof.md.tmp.44468.1776785910004",
+    "directions/29-3d-vision-neural-rendering/prof.md.tmp.44468.1776785883380",
+    "directions/27-marl/prof.md.tmp.44468.1776785842344",
+    "directions/25-icl-theory/prof.md.tmp.44468.1776785799927",
+    "directions/24-model-merging/prof.md.tmp.44468.1776785783742",
+    "directions/21-geometric-dl-gnns/prof.md.tmp.44468.1776785717940",
+    "directions/01-reasoning/surveys/survey-test-time-scaling-llms.md",
+    "directions/01-reasoning/surveys/reasoning-on-a-budget.md",
+    "directions/01-reasoning/surveys/frontiers-in-llm-reasoning.md",
+    "directions/01-reasoning/prof.md",
+    "directions/09-llms-for-science/prof.md",
+    "merged.md",
+    "directions/42-explainable-ai/prof.md",
+    "directions/41-distributed-training-serving/prof.md",
+    "directions/40-ml-compilers/prof.md",
+    "directions/39-ai-policy/prof.md",
+    "directions/38-ai-ethics-fairness/prof.md",
+    "directions/37-hci/prof.md",
+    "directions/36-ai-math-theorem/prof.md",
+    "directions/35-ai-neuroscience/prof.md",
+    "directions/34-ai-physics-climate/prof.md",
+    "directions/33-ai-chemistry-materials/prof.md",
+    "directions/32-ai-biology/prof.md",
+    "directions/31-medical-imaging/prof.md",
+    "directions/30-video-understanding-generation/prof.md",
+    "directions/29-3d-vision-neural-rendering/prof.md",
+    "directions/28-rl-robotics/prof.md",
+    "directions/27-marl/prof.md",
+    "directions/26-deep-rl-offline-rl/prof.md"
+  ]
+}

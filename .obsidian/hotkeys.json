@@ -1,0 +1,11 @@
+{
+  "obsidian-title-serial-number-plugin:set-title-serial-number": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "Z"
+    }
+  ]
+}
