@@ -59,3 +59,10 @@ for the 42 directions proposed in the merge.md
 
 
 Current Focus: 1,2,3,7,8,19,20,22,25,26,27,42
+
+clustering a bit:
+- A. Safe AI and AI Alignment : 8,19,22,42
+- B. Agentic frameworks: 1,2,7,27
+- C. Generative + reasoning: 1, 3, 20
+
+My ranking would be, A = B > C as C seems to be bit demanding on the foundations, more in to the real maths and stuff, could be hard for first academic research

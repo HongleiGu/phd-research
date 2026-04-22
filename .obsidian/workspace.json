@@ -27,30 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "directions/01-reasoning/surveys/frontiers-in-llm-reasoning.md",
+                "file": "directions/08-alignment-safety-mi/papers/dynamic-back-substitution-nn-verification.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "frontiers-in-llm-reasoning"
-            }
-          },
-          {
-            "id": "560483e35679da0f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "directions/02-agentic-rl/rl-based-agentic-search.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "rl-based-agentic-search"
+              "title": "dynamic-back-substitution-nn-verification"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -212,43 +198,43 @@
       "bases:新建数据库": false
     }
   },
-  "active": "560483e35679da0f",
+  "active": "0cb9e9f207e7c759",
   "lastOpenFiles": [
-    "directions/02-agentic-rl/landscape-of-agentic-rl-for-llms.md",
-    "directions/01-reasoning/surveys/toward-large-reasoning-models.md",
-    "directions/35-ai-neuroscience/prof.md.tmp.44468.1776786024593",
-    "directions/34-ai-physics-climate/prof.md.tmp.44468.1776785994889",
-    "directions/32-ai-biology/prof.md.tmp.44468.1776785954114",
-    "directions/31-medical-imaging/prof.md.tmp.44468.1776785929178",
-    "directions/01-reasoning/未命名.md",
-    "directions/30-video-understanding-generation/prof.md.tmp.44468.1776785910004",
-    "directions/29-3d-vision-neural-rendering/prof.md.tmp.44468.1776785883380",
-    "directions/27-marl/prof.md.tmp.44468.1776785842344",
-    "directions/25-icl-theory/prof.md.tmp.44468.1776785799927",
-    "directions/24-model-merging/prof.md.tmp.44468.1776785783742",
-    "directions/21-geometric-dl-gnns/prof.md.tmp.44468.1776785717940",
-    "directions/01-reasoning/surveys/survey-test-time-scaling-llms.md",
-    "directions/01-reasoning/surveys/reasoning-on-a-budget.md",
+    "directions/02-agentic-rl/papers/stateact.md",
+    "directions/02-agentic-rl/papers/sageflex-marl-power-grids.md",
+    "directions/02-agentic-rl/papers/osworld-verified.md",
+    "directions/02-agentic-rl/papers/memo-memory-efficient-rl-agents.md",
+    "directions/02-agentic-rl/papers/learn-by-interact.md",
     "directions/01-reasoning/surveys/frontiers-in-llm-reasoning.md",
-    "directions/01-reasoning/prof.md",
-    "directions/09-llms-for-science/prof.md",
-    "merged.md",
-    "directions/42-explainable-ai/prof.md",
-    "directions/41-distributed-training-serving/prof.md",
-    "directions/40-ml-compilers/prof.md",
-    "directions/39-ai-policy/prof.md",
-    "directions/38-ai-ethics-fairness/prof.md",
-    "directions/37-hci/prof.md",
-    "directions/36-ai-math-theorem/prof.md",
-    "directions/35-ai-neuroscience/prof.md",
-    "directions/34-ai-physics-climate/prof.md",
-    "directions/33-ai-chemistry-materials/prof.md",
-    "directions/32-ai-biology/prof.md",
-    "directions/31-medical-imaging/prof.md",
-    "directions/30-video-understanding-generation/prof.md",
-    "directions/29-3d-vision-neural-rendering/prof.md",
-    "directions/28-rl-robotics/prof.md",
-    "directions/27-marl/prof.md",
-    "directions/26-deep-rl-offline-rl/prof.md"
+    "directions/02-agentic-rl/rl-based-agentic-search.md",
+    "directions/42-explainable-ai/papers/chockler-rex-causal-explanations.md",
+    "directions/42-explainable-ai/papers/hyperbolic-sphere-neural-reasoning.md",
+    "directions/42-explainable-ai/papers/robust-explainable-ai-book.md",
+    "directions/42-explainable-ai/papers/argumentation-contestable-llm-decision-support.md",
+    "directions/27-marl/papers/lomuscio-marl-verification.md",
+    "directions/27-marl/papers/albrecht-marl-textbook.md",
+    "directions/27-marl/papers/sakana-ai-scientist.md",
+    "directions/27-marl/papers/sageflex-marl-power-grids.md",
+    "directions/26-deep-rl-offline-rl/papers/vanderschaar-offline-rl-medicine.md",
+    "directions/26-deep-rl-offline-rl/papers/agentless-vs-agentic-rl.md",
+    "directions/26-deep-rl-offline-rl/papers/memo-memory-efficient-rl.md",
+    "directions/26-deep-rl-offline-rl/papers/deepseek-r1-grpo.md",
+    "directions/25-icl-theory/papers/note-on-icl-theory-frontier.md",
+    "directions/25-icl-theory/papers/note-on-icl-theory-frontier.md.tmp.6180.1776810403727",
+    "directions/25-icl-theory/papers/oatml-uncertainty-aware-verification.md",
+    "directions/25-icl-theory/papers/spare-sae-icl-steering.md",
+    "directions/25-icl-theory/papers/spare-sae-icl-steering.md.tmp.6180.1776810369913",
+    "directions/25-icl-theory/papers/ferreira-causal-attribution-icml2025.md",
+    "directions/22-causal-ml/papers/van-der-schaar-iclr-2026.md",
+    "directions/22-causal-ml/papers/van-der-schaar-iclr-2026.md.tmp.6180.1776810329952",
+    "directions/22-causal-ml/papers/atomic-inference-nli.md",
+    "directions/22-causal-ml/papers/synthcraft-rl-llm-synthetic-healthcare.md",
+    "directions/20-generative-model-theory/papers/diffucoder.md.tmp.6180.1776810248424",
+    "directions/20-generative-model-theory/papers/dream-vlx-diffusion-backbones.md.tmp.6180.1776810218608",
+    "directions/20-generative-model-theory/papers/optimal-diagonal-covariance.md.tmp.6180.1776810198812",
+    "directions/19-bayesian-dl/papers/bayesian-computation-chapter.md.tmp.6180.1776810171413",
+    "directions/08-alignment-safety-mi/papers/prism-alignment-dataset.md.tmp.6180.1776810025754",
+    "directions/07-agentic-rag/papers/fine-tuning-rag-for-new-skills.md.tmp.6180.1776809924523",
+    "directions/03-multimodal/papers/mip-against-agent.md.tmp.6180.1776809851567"
   ]
 }
